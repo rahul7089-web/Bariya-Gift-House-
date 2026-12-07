@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="640" y2="640" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3C111C"/>
+      <stop offset="100%" stop-color="#22080E"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="42%" r="45%">
+      <stop offset="0%" stop-color="#FFE49E" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#D9983A" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#3C111C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8DF9D"/>
+      <stop offset="55%" stop-color="#C78F38"/>
+      <stop offset="100%" stop-color="#875816"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="640" fill="url(#bg)"/>
+  <circle cx="320" cy="285" r="245" fill="url(#glow)"/>
+
+  <!-- Ornate Temple Arch Frame -->
+  <rect x="130" y="95" width="380" height="410" rx="22" fill="#230C12" stroke="url(#gold)" stroke-width="14"/>
+  <path d="M168 470V220C168 155 235 128 320 128C405 128 472 155 472 220V470Z" fill="#32121B" stroke="#E8C272" stroke-opacity="0.5" stroke-width="2.5"/>
+
+  <!-- Radiant Halo -->
+  <circle cx="320" cy="275" r="95" fill="url(#glow)"/>
+
+  <!-- Stylized Devotional Figures & Flute -->
+  <ellipse cx="282" cy="245" rx="28" ry="34" fill="#EDBE70"/>
+  <ellipse cx="358" cy="252" rx="26" ry="32" fill="#F6D797"/>
+  <path d="M242 365C244 312 266 292 288 292C310 292 320 312 324 365Z" fill="#7D2238" stroke="url(#gold)" stroke-width="2.5"/>
+  <path d="M318 365C322 312 338 295 360 295C382 295 398 315 402 365Z" fill="#A6344D" stroke="url(#gold)" stroke-width="2.5"/>
+  <path d="M273 206C271 178 293 163 305 180C310 187 298 206 285 209Z" fill="#378C79" stroke="url(#gold)" stroke-width="2"/>
+  <circle cx="290" cy="185" r="4.5" fill="#FFE699"/>
+  <line x1="238" y1="292" x2="375" y2="276" stroke="url(#gold)" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Lotus Pedestal -->
+  <path d="M238 408C276 382 364 382 402 408C364 428 276 428 238 408Z" fill="url(#gold)"/>
+
+  <!-- Lit Diya at Base -->
+  <g transform="translate(260 510)">
+    <path d="M60 -22C74 -2 76 16 60 22C44 16 46 -2 60 -22Z" fill="#FFD15C"/>
+    <path d="M12 24H108C96 48 24 48 12 24Z" fill="url(#gold)"/>
+  </g>
+</svg>

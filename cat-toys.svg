@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="640" y2="640" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDF2EB"/>
+      <stop offset="100%" stop-color="#F2D9C9"/>
+    </linearGradient>
+    <linearGradient id="fur" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E7BA8D"/>
+      <stop offset="100%" stop-color="#BD824E"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="640" fill="url(#bg)"/>
+  <circle cx="320" cy="310" r="220" fill="#FFFBF7" opacity="0.72"/>
+
+  <!-- Cute Plush Teddy Bear -->
+  <g transform="translate(150 140)">
+    <!-- Ears -->
+    <circle cx="65" cy="60" r="36" fill="url(#fur)"/>
+    <circle cx="65" cy="60" r="19" fill="#F8DEC5"/>
+    <circle cx="195" cy="60" r="36" fill="url(#fur)"/>
+    <circle cx="195" cy="60" r="19" fill="#F8DEC5"/>
+
+    <!-- Body -->
+    <ellipse cx="130" cy="270" rx="86" ry="96" fill="url(#fur)"/>
+    <ellipse cx="130" cy="276" rx="52" ry="62" fill="#F8DEC5"/>
+
+    <!-- Arms -->
+    <ellipse cx="42" cy="242" rx="34" ry="24" transform="rotate(-24 42 242)" fill="url(#fur)"/>
+    <ellipse cx="218" cy="242" rx="34" ry="24" transform="rotate(24 218 242)" fill="url(#fur)"/>
+
+    <!-- Feet -->
+    <ellipse cx="78" cy="355" rx="36" ry="26" fill="url(#fur)"/>
+    <ellipse cx="78" cy="355" rx="20" ry="14" fill="#F8DEC5"/>
+    <ellipse cx="182" cy="355" rx="36" ry="26" fill="url(#fur)"/>
+    <ellipse cx="182" cy="355" rx="20" ry="14" fill="#F8DEC5"/>
+
+    <!-- Head -->
+    <circle cx="130" cy="122" r="76" fill="url(#fur)"/>
+    <ellipse cx="130" cy="140" rx="34" ry="26" fill="#F8DEC5"/>
+    <circle cx="104" cy="110" r="7.5" fill="#2A1914"/>
+    <circle cx="156" cy="110" r="7.5" fill="#2A1914"/>
+    <circle cx="106" cy="107" r="2.2" fill="#FFFFFF"/>
+    <circle cx="158" cy="107" r="2.2" fill="#FFFFFF"/>
+    <ellipse cx="130" cy="132" rx="11" ry="8" fill="#4A271C"/>
+    <path d="M120 146Q130 156 140 146" stroke="#4A271C" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Maroon Satin Bow Tie -->
+    <path d="M130 198L96 180V216L130 198ZM130 198L164 180V216L130 198Z" fill="#7D2036"/>
+    <circle cx="130" cy="198" r="9" fill="#C9923B"/>
+  </g>
+
+  <!-- Polka-Dot Return Gift Box -->
+  <g transform="translate(380 355)">
+    <rect x="0" y="25" width="150" height="125" rx="12" fill="#7D2036"/>
+    <circle cx="34" cy="65" r="7" fill="#F6D992" opacity="0.7"/>
+    <circle cx="116" cy="65" r="7" fill="#F6D992" opacity="0.7"/>
+    <circle cx="34" cy="115" r="7" fill="#F6D992" opacity="0.7"/>
+    <circle cx="116" cy="115" r="7" fill="#F6D992" opacity="0.7"/>
+    <rect x="-8" y="8" width="166" height="28" rx="6" fill="#9A2D46"/>
+    <rect x="64" y="8" width="22" height="142" fill="#F6D992"/>
+    <path d="M75 8C54 -22 26 -6 52 8M75 8C96 -22 124 -6 98 8" stroke="#F6D992" stroke-width="7" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="640" y2="640" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6EEE3"/>
+      <stop offset="100%" stop-color="#E3D2BE"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7DC9A"/>
+      <stop offset="50%" stop-color="#C78F37"/>
+      <stop offset="100%" stop-color="#8B5A18"/>
+    </linearGradient>
+    <radialGradient id="lanternGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF7CD"/>
+      <stop offset="60%" stop-color="#F7B343" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#F7B343" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="640" fill="url(#bg)"/>
+  <circle cx="320" cy="320" r="220" fill="#FFF9F1" opacity="0.65"/>
+
+  <!-- Geometric Brass Lantern -->
+  <g transform="translate(155 135)">
+    <path d="M60 75H190L212 315H38L60 75Z" fill="#3B1A22" stroke="url(#gold)" stroke-width="6"/>
+    <circle cx="125" cy="195" r="78" fill="url(#lanternGlow)"/>
+    <path d="M88 75V315M162 75V315M52 155H198M46 235H204" stroke="url(#gold)" stroke-width="3"/>
+    <path d="M52 75C75 34 175 34 198 75Z" fill="url(#gold)"/>
+    <circle cx="125" cy="24" r="14" stroke="url(#gold)" stroke-width="4"/>
+    <rect x="28" y="315" width="194" height="22" rx="6" fill="url(#gold)"/>
+  </g>
+
+  <!-- Fluted Ceramic Vase & Botanicals -->
+  <g transform="translate(360 220)">
+    <path d="M65 110C38 148 34 218 52 272H148C166 218 162 148 135 110L124 72H76L65 110Z" fill="#FFFDF9" stroke="#C78F37" stroke-width="3"/>
+    <path d="M82 110V272M100 110V272M118 110V272" stroke="#E4D2BA" stroke-width="2"/>
+    <path d="M100 72C82 28 54 12 35 -10M100 72C118 22 142 6 164 -14M100 72V-24" stroke="#6B1D2F" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="35" cy="-10" r="12" fill="#D4844A"/>
+    <circle cx="100" cy="-24" r="14" fill="#EBB454"/>
+    <circle cx="164" cy="-14" r="11" fill="#46735F"/>
+  </g>
+
+  <!-- Tabletop Surface -->
+  <rect x="70" y="492" width="500" height="16" rx="8" fill="#7D4A31"/>
+</svg>

@@ -1,0 +1,935 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Baraiya Gift House (बरैया गिफ्ट हाउस) — Gifts, Decor &amp; Household | Shivpuri</title>
+  <meta
+    name="description"
+    content="Baraiya Gift House in Shri Mangal Colony, Near Old Private Bus Stand, Shivpuri (4.5★). Explore wedding &amp; festival gifts, devotional wall art, home decor, teddy bears, and household essentials at the best price. Open daily 10:30 AM – 9:00 PM."
+  />
+  <meta name="theme-color" content="#6B1D2F" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Noto+Sans+Devanagari:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" aria-hidden="true">
+    <span class="scroll-progress__bar" id="scrollProgressBar"></span>
+  </div>
+
+  <!-- Top Storefront Ribbon -->
+  <div class="announcement-bar">
+    <div class="container announcement-bar__inner">
+      <div class="announcement-bar__status">
+        <span class="status-dot" id="headerStatusDot" aria-hidden="true"></span>
+        <span id="headerStatusText">Open Daily · 10:30 AM – 9:00 PM</span>
+      </div>
+      <p class="announcement-bar__text">
+        Shri Mangal Colony, Near Old Private Bus Stand, Shivpuri &nbsp;·&nbsp;
+        <strong>4.5 ★</strong> Rated on Google
+      </p>
+      <a class="announcement-bar__phone" href="tel:+919893633141">
+        Call: 098936 33141
+      </a>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container site-header__inner">
+      <a href="#top" class="brand" aria-label="Baraiya Gift House Home">
+        <span class="brand__emblem" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="2" width="36" height="36" rx="10" stroke="currentColor" stroke-width="1.6" />
+            <path d="M11 19H29V30C29 31.1 28.1 32 27 32H13C11.9 32 11 31.1 11 30V19Z" stroke="currentColor" stroke-width="1.6" />
+            <path d="M9.5 14.5H30.5V19H9.5V14.5Z" stroke="currentColor" stroke-width="1.6" />
+            <path d="M20 14.5V32" stroke="currentColor" stroke-width="1.6" />
+            <path d="M20 14.5C17.5 14.5 14.5 12.6 15.2 10.3C15.8 8.3 18.6 9.2 20 14.5Z" stroke="currentColor" stroke-width="1.6" />
+            <path d="M20 14.5C22.5 14.5 25.5 12.6 24.8 10.3C24.2 8.3 21.4 9.2 20 14.5Z" stroke="currentColor" stroke-width="1.6" />
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">Baraiya Gift House</span>
+          <span class="brand__hindi" lang="hi">बरैया गिफ्ट हाउस · शिवपुरी</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#collections" class="main-nav__link">Collections</a>
+        <a href="#catalog" class="main-nav__link">Catalog</a>
+        <a href="#concierge" class="main-nav__link">Gift Finder</a>
+        <a href="#reviews" class="main-nav__link">Reviews</a>
+        <a href="#visit" class="main-nav__link">Visit Store</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="btn-icon-pill"
+          id="openGiftDrawerBtn"
+          aria-label="Open Gift Inquiry List"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M6 7h12l-1 13H7L6 7z" />
+            <path d="M9 7a3 3 0 0 1 6 0" />
+          </svg>
+          <span class="btn-icon-pill__label">Gift List</span>
+          <span class="badge-count" id="giftCountBadge">0</span>
+        </button>
+
+        <a href="tel:+919893633141" class="btn btn--primary btn--sm hide-mobile">
+          Call Store
+        </a>
+
+        <button
+          type="button"
+          class="mobile-menu-toggle"
+          id="mobileMenuBtn"
+          aria-expanded="false"
+          aria-controls="mobileNavDrawer"
+          aria-label="Toggle navigation menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobileNavDrawer" hidden>
+      <div class="container mobile-nav__inner">
+        <a href="#collections" class="mobile-nav__link">Collections</a>
+        <a href="#catalog" class="mobile-nav__link">Browse Catalog</a>
+        <a href="#concierge" class="mobile-nav__link">Occasion Gift Finder</a>
+        <a href="#reviews" class="mobile-nav__link">Customer Reviews</a>
+        <a href="#visit" class="mobile-nav__link">Directions &amp; Hours</a>
+        <div class="mobile-nav__cta">
+          <a href="tel:+919893633141" class="btn btn--primary btn--full">Call 098936 33141</a>
+          <a
+            href="https://maps.app.goo.gl/stSZGcADYwq29erJA"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn--outline btn--full"
+          >
+            Open Google Maps
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <!-- Subtle Decorative Mandala SVG Watermark -->
+      <div class="hero__ornament" aria-hidden="true">
+        <svg viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="200" cy="200" r="190" stroke="currentColor" stroke-width="0.8" stroke-dasharray="4 6" />
+          <circle cx="200" cy="200" r="145" stroke="currentColor" stroke-width="0.8" />
+          <circle cx="200" cy="200" r="95" stroke="currentColor" stroke-width="0.8" stroke-dasharray="2 4" />
+          <path d="M200 10V390M10 200H390M66 66L334 334M334 66L66 334" stroke="currentColor" stroke-width="0.5" />
+        </svg>
+      </div>
+
+      <div class="container hero__grid">
+        <div class="hero__content" data-reveal="up">
+          <div class="eyebrow-pill">
+            <span class="stars-inline" aria-hidden="true">★★★★★</span>
+            <span>4.5 ★ Rated Gift &amp; Decor Store in Shivpuri</span>
+          </div>
+
+          <h1 class="hero__title">
+            Thoughtful Gifts, <em>Devotional Art</em> &amp; Home Treasures.
+          </h1>
+
+          <p class="hero__subtitle">
+            From festive gift hampers, framed Radha-Krishna artwork, and plush teddy bears to everyday household essentials and home decoration — curated under one roof near Old Private Bus Stand at honest local prices.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#catalog" class="btn btn--primary btn--lg">
+              Explore Collections
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a
+              href="https://maps.app.goo.gl/stSZGcADYwq29erJA"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--outline btn--lg"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M12 21s-7-5.7-7-11a7 7 0 1 1 14 0c0 5.3-7 11-7 11z" />
+                <circle cx="12" cy="10" r="2.5" />
+              </svg>
+              Get Directions
+            </a>
+          </div>
+
+          <dl class="hero-stats">
+            <div class="hero-stat">
+              <dt>Google Rating</dt>
+              <dd><span class="counter" data-target="4.5" data-decimals="1">4.5</span> ★ <small>(10 reviews)</small></dd>
+            </div>
+            <div class="hero-stat">
+              <dt>Open All Week</dt>
+              <dd>10:30 AM – 9 PM</dd>
+            </div>
+            <div class="hero-stat">
+              <dt>Local Promise</dt>
+              <dd>Best Price &amp; Variety</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero__media" data-reveal="scale">
+          <div class="hero-frame">
+            <div class="hero-frame__corner hero-frame__corner--tl" aria-hidden="true"></div>
+            <div class="hero-frame__corner hero-frame__corner--br" aria-hidden="true"></div>
+            <img
+              src="assets/hero-showcase.svg"
+              alt="Curated gifts, framed Radha-Krishna devotional wall art, brass diyas, and wrapped hampers at Baraiya Gift House"
+              class="hero-frame__img"
+              width="1200"
+              height="750"
+              fetchpriority="high"
+            />
+          </div>
+
+          <!-- Floating Storefront Info Card -->
+          <div class="floating-card floating-card--store float-slow">
+            <div class="floating-card__head">
+              <span class="live-pill" id="heroLivePill">
+                <span class="live-pill__dot"></span>
+                <span id="heroLiveLabel">Open Today</span>
+              </span>
+              <span class="plus-code">CMF6+G7</span>
+            </div>
+            <p class="floating-card__address">Shri Mangal Colony, Near Old Private Bus Stand, Shivpuri</p>
+            <a href="tel:+919893633141" class="floating-card__phone">📞 098936 33141</a>
+          </div>
+
+          <!-- Floating Review Quote Card -->
+          <div class="floating-card floating-card--quote float-delayed">
+            <span class="quote-badge">★★★★★</span>
+            <p>“You will get all you want for the decoration, Gifting, household items.”</p>
+            <cite>— Pallav Jain, Local Guide</cite>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Continuous Marquee Ribbon -->
+    <section class="marquee-band" aria-label="Store Specialties">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>Wedding &amp; Anniversary Hampers</span>
+          <i aria-hidden="true">✦</i>
+          <span>Devotional Framed Art</span>
+          <i aria-hidden="true">✦</i>
+          <span>Home Decoration &amp; Showpieces</span>
+          <i aria-hidden="true">✦</i>
+          <span>Plush Teddy Bears &amp; Toys</span>
+          <i aria-hidden="true">✦</i>
+          <span>Household &amp; Kitchen Giftware</span>
+          <i aria-hidden="true">✦</i>
+          <span>Festive Return Gifts</span>
+          <i aria-hidden="true">✦</i>
+          <span>Honest Best Prices</span>
+          <i aria-hidden="true">✦</i>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span>Wedding &amp; Anniversary Hampers</span>
+          <i>✦</i>
+          <span>Devotional Framed Art</span>
+          <i>✦</i>
+          <span>Home Decoration &amp; Showpieces</span>
+          <i>✦</i>
+          <span>Plush Teddy Bears &amp; Toys</span>
+          <i>✦</i>
+          <span>Household &amp; Kitchen Giftware</span>
+          <i>✦</i>
+          <span>Festive Return Gifts</span>
+          <i>✦</i>
+          <span>Honest Best Prices</span>
+          <i>✦</i>
+        </div>
+      </div>
+    </section>
+
+    <!-- Curated Collections -->
+    <section class="section" id="collections">
+      <div class="container">
+        <div class="section-header" data-reveal="up">
+          <div>
+            <span class="section-kicker">Curated Departments</span>
+            <h2 class="section-title">Everything for Gifting, Decor &amp; Home</h2>
+          </div>
+          <p class="section-desc">
+            Select any department below to jump straight into curated in-store gift ideas and request pricing or availability in one tap.
+          </p>
+        </div>
+
+        <div class="collections-grid">
+          <article class="collection-card collection-card--featured" data-reveal="up" data-delay="0">
+            <div class="collection-card__media">
+              <img
+                src="assets/cat-gifting.svg"
+                alt="Curated wedding and festival gift hampers wrapped with silk ribbons"
+                loading="lazy"
+                width="700"
+                height="700"
+              />
+            </div>
+            <div class="collection-card__body">
+              <span class="collection-card__tag">Most Popular</span>
+              <h3>Gifting &amp; Celebration Hampers</h3>
+              <p>Wedding trays, dry-fruit boxes, anniversary keepsakes, and custom ribbon-wrapped hampers.</p>
+              <button type="button" class="collection-card__btn" data-filter-jump="gifting">
+                Explore Gifting →
+              </button>
+            </div>
+          </article>
+
+          <article class="collection-card" data-reveal="up" data-delay="80">
+            <div class="collection-card__media">
+              <img
+                src="assets/cat-devotional.svg"
+                alt="Framed Radha-Krishna devotional wall art and brass diya"
+                loading="lazy"
+                width="700"
+                height="700"
+              />
+            </div>
+            <div class="collection-card__body">
+              <span class="collection-card__tag">Sacred &amp; Auspicious</span>
+              <h3>Devotional Art &amp; Puja</h3>
+              <p>Framed Radha-Krishna paintings, brass murtis, diyas, and Griha Pravesh blessings.</p>
+              <button type="button" class="collection-card__btn" data-filter-jump="devotional">
+                Explore Devotional →
+              </button>
+            </div>
+          </article>
+
+          <article class="collection-card" data-reveal="up" data-delay="160">
+            <div class="collection-card__media">
+              <img
+                src="assets/cat-decor.svg"
+                alt="Indian home decor brass showpieces, lanterns, and ceramic vases"
+                loading="lazy"
+                width="700"
+                height="700"
+              />
+            </div>
+            <div class="collection-card__body">
+              <span class="collection-card__tag">Living Spaces</span>
+              <h3>Home Decoration</h3>
+              <p>Brass showpieces, fairy-light lanterns, wall clocks, and floral tabletop accents.</p>
+              <button type="button" class="collection-card__btn" data-filter-jump="decor">
+                Explore Decor →
+              </button>
+            </div>
+          </article>
+
+          <article class="collection-card" data-reveal="up" data-delay="240">
+            <div class="collection-card__media">
+              <img
+                src="assets/cat-household.svg"
+                alt="Ceramic tea sets, serving trays, and household essentials"
+                loading="lazy"
+                width="700"
+                height="700"
+              />
+            </div>
+            <div class="collection-card__body">
+              <span class="collection-card__tag">Everyday Utility</span>
+              <h3>Household &amp; Kitchen</h3>
+              <p>Ceramic cup-saucer sets, insulated flasks, serving trays, and practical home gifts.</p>
+              <button type="button" class="collection-card__btn" data-filter-jump="household">
+                Explore Household →
+              </button>
+            </div>
+          </article>
+
+          <article class="collection-card" data-reveal="up" data-delay="320">
+            <div class="collection-card__media">
+              <img
+                src="assets/cat-toys.svg"
+                alt="Plush teddy bears and colorful birthday return gift boxes"
+                loading="lazy"
+                width="700"
+                height="700"
+              />
+            </div>
+            <div class="collection-card__body">
+              <span class="collection-card__tag">Kids &amp; Birthdays</span>
+              <h3>Teddy Bears &amp; Return Gifts</h3>
+              <p>Soft plushies, birthday surprises, and bulk return-gift packs for school &amp; family parties.</p>
+              <button type="button" class="collection-card__btn" data-filter-jump="toys">
+                Explore Toys →
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Product Catalog -->
+    <section class="section section--tinted" id="catalog">
+      <div class="container">
+        <div class="section-header" data-reveal="up">
+          <div>
+            <span class="section-kicker">In-Store Showcase</span>
+            <h2 class="section-title">Browse Featured Gift &amp; Decor Picks</h2>
+          </div>
+          <p class="section-desc">
+            Add items to your <strong>Gift List</strong> to check availability, request bulk pricing, or reserve items via call/WhatsApp before visiting our Shivpuri store.
+          </p>
+        </div>
+
+        <!-- Filter & Search Controls -->
+        <div class="catalog-controls" data-reveal="up">
+          <div class="search-field">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" />
+              <path d="M20 20l-3.5-3.5" />
+            </svg>
+            <input
+              type="search"
+              id="catalogSearch"
+              placeholder="Search teddy, Radha Krishna, brass, dinner set, wedding..."
+              aria-label="Search gift catalog"
+            />
+          </div>
+
+          <div class="select-group">
+            <label for="occasionSelect" class="sr-only">Filter by Occasion</label>
+            <select id="occasionSelect" class="custom-select">
+              <option value="all">All Occasions</option>
+              <option value="wedding">Wedding &amp; Anniversary</option>
+              <option value="birthday">Birthday &amp; Kids</option>
+              <option value="housewarming">Housewarming &amp; Puja</option>
+              <option value="festive">Diwali &amp; Festive</option>
+            </select>
+
+            <label for="sortSelect" class="sr-only">Sort items</label>
+            <select id="sortSelect" class="custom-select">
+              <option value="featured">Featured First</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Category Tabs -->
+        <div class="filter-pills" role="tablist" aria-label="Product categories" id="categoryFilterBar">
+          <button type="button" class="filter-pill is-active" role="tab" aria-selected="true" data-category="all">
+            All Items
+          </button>
+          <button type="button" class="filter-pill" role="tab" aria-selected="false" data-category="gifting">
+            Gifting &amp; Hampers
+          </button>
+          <button type="button" class="filter-pill" role="tab" aria-selected="false" data-category="devotional">
+            Devotional Art
+          </button>
+          <button type="button" class="filter-pill" role="tab" aria-selected="false" data-category="decor">
+            Home Decor
+          </button>
+          <button type="button" class="filter-pill" role="tab" aria-selected="false" data-category="household">
+            Household Items
+          </button>
+          <button type="button" class="filter-pill" role="tab" aria-selected="false" data-category="toys">
+            Teddy &amp; Toys
+          </button>
+        </div>
+
+        <div class="catalog-meta">
+          <p id="catalogResultCount">Showing 12 curated items</p>
+          <p class="catalog-meta__note">*Indicative in-store ranges — visit or call for latest designs &amp; discounts.</p>
+        </div>
+
+        <!-- Catalog Cards Grid (Hydrated by script.js) -->
+        <div class="catalog-grid" id="catalogGrid"></div>
+
+        <div class="empty-state" id="catalogEmptyState" hidden>
+          <h3>No matching items found</h3>
+          <p>Try clearing your search or switching to “All Items” to explore everything we carry in-store.</p>
+          <button type="button" class="btn btn--outline" id="resetCatalogFiltersBtn">Reset Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Gift Concierge / Occasion Finder -->
+    <section class="section" id="concierge">
+      <div class="container">
+        <div class="concierge-box" data-reveal="up">
+          <div class="concierge-box__intro">
+            <span class="section-kicker">Quick Gift Concierge</span>
+            <h2 class="section-title">Not Sure What to Gift? Pick an Occasion &amp; Budget</h2>
+            <p>
+              Tell us who you are shopping for and we’ll instantly suggest popular combinations available at Baraiya Gift House.
+            </p>
+
+            <div class="concierge-controls">
+              <div class="control-block">
+                <span class="control-label">1. Select Occasion</span>
+                <div class="chip-row" id="conciergeOccasions">
+                  <button type="button" class="choice-chip is-active" data-occ="wedding">Wedding / Shagun</button>
+                  <button type="button" class="choice-chip" data-occ="birthday">Birthday &amp; Kids</button>
+                  <button type="button" class="choice-chip" data-occ="housewarming">Griha Pravesh</button>
+                  <button type="button" class="choice-chip" data-occ="festive">Festive &amp; Corporate</button>
+                </div>
+              </div>
+
+              <div class="control-block">
+                <span class="control-label">2. Budget Range</span>
+                <div class="chip-row" id="conciergeBudgets">
+                  <button type="button" class="choice-chip is-active" data-budget="value">Under ₹500</button>
+                  <button type="button" class="choice-chip" data-budget="mid">₹500 – ₹1,200</button>
+                  <button type="button" class="choice-chip" data-budget="premium">₹1,200+</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="concierge-result" id="conciergeResult" aria-live="polite">
+            <!-- Dynamically updated by script.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Store Promises / Heritage Banner -->
+    <section class="section section--velvet">
+      <div class="container">
+        <div class="promises-header" data-reveal="up">
+          <span class="section-kicker section-kicker--gold">Why Shivpuri Chooses Us</span>
+          <h2 class="section-title section-title--light">A Neighbourhood Gift House Built on Variety &amp; Value</h2>
+        </div>
+
+        <div class="promises-grid">
+          <div class="promise-card" data-reveal="up" data-delay="0">
+            <span class="promise-card__num">01</span>
+            <h3>All-in-One Destination</h3>
+            <p>Decoration, festival gifting, devotional frames, soft toys, and everyday household essentials under one roof.</p>
+          </div>
+          <div class="promise-card" data-reveal="up" data-delay="90">
+            <span class="promise-card__num">02</span>
+            <h3>Honest Best Prices</h3>
+            <p>Fair neighbourhood pricing praised by returning Shivpuri shoppers — ideal for both single gifts and bulk family orders.</p>
+          </div>
+          <div class="promise-card" data-reveal="up" data-delay="180">
+            <span class="promise-card__num">03</span>
+            <h3>Gift-Ready Presentation</h3>
+            <p>Clean packaging, decorative wraps, and ribbons so your present looks celebratory the moment you leave our counter.</p>
+          </div>
+          <div class="promise-card" data-reveal="up" data-delay="270">
+            <span class="promise-card__num">04</span>
+            <h3>Open 7 Days a Week</h3>
+            <p>Visit any day between 10:30 AM and 9:00 PM in Shri Mangal Colony, right near the Old Private Bus Stand.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Google Reviews & Rating Breakdown -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section-header" data-reveal="up">
+          <div>
+            <span class="section-kicker">Verified Google Reviews</span>
+            <h2 class="section-title">Loved by Shoppers Across Shivpuri</h2>
+          </div>
+          <a
+            href="https://maps.app.goo.gl/stSZGcADYwq29erJA"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn--outline"
+          >
+            View on Google Maps ↗
+          </a>
+        </div>
+
+        <div class="reviews-layout">
+          <!-- Rating Summary Panel -->
+          <aside class="rating-summary" data-reveal="up">
+            <div class="rating-summary__score">
+              <span class="big-score">4.5</span>
+              <div>
+                <div class="rating-stars" aria-label="4.5 out of 5 stars">★★★★☆</div>
+                <p>Based on <strong>10 Google reviews</strong></p>
+              </div>
+            </div>
+
+            <div class="rating-bars" id="ratingBars">
+              <div class="rating-bar-row">
+                <span>5 ★</span>
+                <div class="bar-track"><div class="bar-fill" data-width="80%"></div></div>
+                <span class="bar-count">8</span>
+              </div>
+              <div class="rating-bar-row">
+                <span>4 ★</span>
+                <div class="bar-track"><div class="bar-fill" data-width="10%"></div></div>
+                <span class="bar-count">1</span>
+              </div>
+              <div class="rating-bar-row">
+                <span>3 ★</span>
+                <div class="bar-track"><div class="bar-fill" data-width="0%"></div></div>
+                <span class="bar-count">0</span>
+              </div>
+              <div class="rating-bar-row">
+                <span>2 ★</span>
+                <div class="bar-track"><div class="bar-fill" data-width="0%"></div></div>
+                <span class="bar-count">0</span>
+              </div>
+              <div class="rating-bar-row">
+                <span>1 ★</span>
+                <div class="bar-track"><div class="bar-fill" data-width="10%"></div></div>
+                <span class="bar-count">1</span>
+              </div>
+            </div>
+
+            <p class="rating-summary__note">
+              Data reflects public Google Maps ratings for Baraiya Gift House, Shivpuri.
+            </p>
+          </aside>
+
+          <!-- Review Cards -->
+          <div class="reviews-grid">
+            <article class="review-card review-card--highlight" data-reveal="up" data-delay="0">
+              <div class="review-card__top">
+                <div class="avatar">PJ</div>
+                <div>
+                  <h3>Pallav Jain</h3>
+                  <span class="reviewer-meta">Local Guide · 32 reviews · 5 years ago</span>
+                </div>
+                <span class="review-stars">★★★★★</span>
+              </div>
+              <blockquote>
+                “You will get all you want for the decoration, Gifting, household items.”
+              </blockquote>
+            </article>
+
+            <article class="review-card review-card--highlight" data-reveal="up" data-delay="90">
+              <div class="review-card__top">
+                <div class="avatar">SS</div>
+                <div>
+                  <h3>sachinsales shivpuri</h3>
+                  <span class="reviewer-meta">Local Guide · 35 reviews · 3 years ago</span>
+                </div>
+                <span class="review-stars">★★★★★</span>
+              </div>
+              <blockquote>
+                “Best price”
+              </blockquote>
+            </article>
+
+            <article class="review-card" data-reveal="up" data-delay="180">
+              <div class="review-card__top">
+                <div class="avatar">TL</div>
+                <div>
+                  <h3>Tirthankar Library</h3>
+                  <span class="reviewer-meta">20 photos · 7 months ago</span>
+                </div>
+                <span class="review-stars">★★★★★</span>
+              </div>
+              <p class="review-rating-only">Rated Baraiya Gift House 5 out of 5 stars on Google Maps.</p>
+            </article>
+
+            <article class="review-card" data-reveal="up" data-delay="240">
+              <div class="review-card__top">
+                <div class="avatar">SJ</div>
+                <div>
+                  <h3>Somya Jain &amp; Milan Jain</h3>
+                  <span class="reviewer-meta">Recent 5-star Google Ratings</span>
+                </div>
+                <span class="review-stars">★★★★★</span>
+              </div>
+              <p class="review-rating-only">Rated 5 out of 5 stars by verified local visitors in Shivpuri.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit Store, Map, Hours & Bulk Inquiry -->
+    <section class="section section--tinted" id="visit">
+      <div class="container">
+        <div class="section-header" data-reveal="up">
+          <div>
+            <span class="section-kicker">Plan Your Visit</span>
+            <h2 class="section-title">Visit Baraiya Gift House in Shivpuri</h2>
+          </div>
+          <p class="section-desc">
+            Conveniently located in Shri Mangal Colony near the Old Private Bus Stand — drop in any day or send us an inquiry ahead of your visit.
+          </p>
+        </div>
+
+        <div class="visit-grid">
+          <!-- Left: Map & Store Details -->
+          <div class="visit-card" data-reveal="up">
+            <div class="map-embed-wrap">
+              <iframe
+                title="Map showing Baraiya Gift House in Shri Mangal Colony, Shivpuri"
+                src="https://maps.google.com/maps?q=25.4237565,77.6606931&z=17&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+              <div class="map-overlay-chip">
+                <span>📍 25.4238° N, 77.6607° E</span>
+                <button type="button" class="copy-chip" id="copyPlusCodeBtn" data-copy="CMF6+G7 Shivpuri, Madhya Pradesh">
+                  Copy Plus Code: CMF6+G7
+                </button>
+              </div>
+            </div>
+
+            <div class="visit-details">
+              <div class="detail-row">
+                <span class="detail-icon" aria-hidden="true">📍</span>
+                <div>
+                  <h3>Store Address</h3>
+                  <p>Shri Mangal Colony, Near Old Private Bus Stand, Shivpuri, Madhya Pradesh 473638</p>
+                  <div class="inline-links">
+                    <a href="https://maps.app.goo.gl/stSZGcADYwq29erJA" target="_blank" rel="noopener noreferrer">
+                      Open in Google Maps ↗
+                    </a>
+                    <button type="button" class="link-btn" id="copyAddressBtn" data-copy="Baraiya Gift House, Shri Mangal Colony, Near Old Private Bus Stand, Shivpuri, Madhya Pradesh 473638">
+                      Copy Address
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="detail-row">
+                <span class="detail-icon" aria-hidden="true">📞</span>
+                <div>
+                  <h3>Phone &amp; WhatsApp Orders</h3>
+                  <p><a href="tel:+919893633141" class="phone-link">098936 33141</a> &nbsp;(+91 98936 33141)</p>
+                </div>
+              </div>
+
+              <div class="detail-row">
+                <span class="detail-icon" aria-hidden="true">🕒</span>
+                <div class="hours-wrap">
+                  <div class="hours-head">
+                    <h3>Opening Hours</h3>
+                    <span class="live-pill" id="hoursLivePill">
+                      <span class="live-pill__dot"></span>
+                      <span id="hoursLiveLabel">Checking hours...</span>
+                    </span>
+                  </div>
+                  <ul class="hours-list" id="hoursList">
+                    <li data-day="1"><span>Monday</span><span>10:30 AM – 9:00 PM</span></li>
+                    <li data-day="2"><span>Tuesday</span><span>10:30 AM – 9:00 PM</span></li>
+                    <li data-day="3"><span>Wednesday</span><span>10:30 AM – 9:00 PM</span></li>
+                    <li data-day="4"><span>Thursday</span><span>10:30 AM – 9:00 PM</span></li>
+                    <li data-day="5"><span>Friday</span><span>10:30 AM – 9:00 PM</span></li>
+                    <li data-day="6"><span>Saturday</span><span>10:30 AM – 9:00 PM</span></li>
+                    <li data-day="0"><span>Sunday</span><span>10:30 AM – 9:00 PM</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Interactive Inquiry Form -->
+          <div class="inquiry-card" data-reveal="up" data-delay="120">
+            <span class="section-kicker">Custom &amp; Bulk Inquiries</span>
+            <h3>Request Gift Ideas or Bulk Event Pricing</h3>
+            <p class="inquiry-card__sub">
+              Planning a wedding, birthday return gifts, or festival hampers in Shivpuri? Share your requirement and send directly to our store WhatsApp or save your request.
+            </p>
+
+            <form id="inquiryForm" class="inquiry-form" novalidate>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="customerName">Your Name</label>
+                  <input type="text" id="customerName" name="name" placeholder="e.g. Ananya Sharma" required minlength="2" />
+                </div>
+                <div class="form-field">
+                  <label for="customerPhone">Phone / WhatsApp</label>
+                  <input type="tel" id="customerPhone" name="phone" placeholder="10-digit mobile number" required pattern="[0-9+\-\s]{10,15}" />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="inquiryOccasion">Occasion</label>
+                  <select id="inquiryOccasion" name="occasion" required>
+                    <option value="Wedding / Shagun">Wedding / Shagun</option>
+                    <option value="Birthday / Return Gifts">Birthday / Return Gifts</option>
+                    <option value="Griha Pravesh / Puja">Griha Pravesh / Puja</option>
+                    <option value="Festival / Corporate Bulk">Festival / Corporate Bulk</option>
+                    <option value="Home Decor & Household">Home Decor &amp; Household</option>
+                  </select>
+                </div>
+                <div class="form-field">
+                  <label for="inquiryQty">Approx. Quantity</label>
+                  <input type="number" id="inquiryQty" name="qty" min="1" max="500" value="1" required />
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="inquiryMessage">What are you looking for?</label>
+                <textarea
+                  id="inquiryMessage"
+                  name="message"
+                  rows="4"
+                  placeholder="Tell us about items (e.g. framed Radha-Krishna art, teddy bears, dinner sets, gift wrapping budget)..."
+                  required
+                  minlength="8"
+                ></textarea>
+              </div>
+
+              <div class="inquiry-actions">
+                <button type="submit" class="btn btn--primary btn--lg btn--full">
+                  Send Inquiry via WhatsApp
+                </button>
+                <button type="button" class="btn btn--outline btn--full" id="saveInquiryLocalBtn">
+                  Submit &amp; Copy Message
+                </button>
+              </div>
+              <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand brand--light">
+          <span class="brand__name">Baraiya Gift House</span>
+          <span class="brand__hindi" lang="hi">बरैया गिफ्ट हाउस · शिवपुरी</span>
+        </div>
+        <p>
+          Your trusted local shop near Old Private Bus Stand, Shivpuri for thoughtful gifting, devotional artwork, home decoration, toys, and household items.
+        </p>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#collections">Departments</a></li>
+          <li><a href="#catalog">In-Store Catalog</a></li>
+          <li><a href="#concierge">Gift Finder</a></li>
+          <li><a href="#reviews">Google Reviews</a></li>
+          <li><a href="#visit">Directions &amp; Hours</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Store Info</h4>
+        <ul class="footer-info">
+          <li>Shri Mangal Colony, Near Old Private Bus Stand, Shivpuri, MP 473638</li>
+          <li>Plus Code: CMF6+G7 Shivpuri</li>
+          <li>Phone: <a href="tel:+919893633141">098936 33141</a></li>
+          <li>Open Daily: 10:30 AM – 9:00 PM</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span id="currentYear">2026</span> Baraiya Gift House, Shivpuri. All rights reserved.</p>
+      <a href="#top" class="back-to-top-link">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Quick View Native Modal (<dialog>) -->
+  <dialog class="product-modal" id="productModal" aria-labelledby="modalTitle">
+    <div class="product-modal__card">
+      <button type="button" class="modal-close" id="closeModalBtn" aria-label="Close product details">✕</button>
+      <div class="product-modal__grid">
+        <div class="product-modal__media">
+          <img id="modalImg" src="" alt="" />
+        </div>
+        <div class="product-modal__info">
+          <span class="product-modal__cat" id="modalCategory"></span>
+          <h2 id="modalTitle"></h2>
+          <p class="product-modal__price" id="modalPrice"></p>
+          <p class="product-modal__desc" id="modalDesc"></p>
+
+          <div class="modal-highlights" id="modalTags"></div>
+
+          <label class="checkbox-row">
+            <input type="checkbox" id="modalGiftWrapCheck" checked />
+            <span>Include complimentary festive gift wrapping note</span>
+          </label>
+
+          <div class="modal-actions">
+            <button type="button" class="btn btn--primary btn--lg" id="modalAddToListBtn">
+              Add to Gift List
+            </button>
+            <a href="tel:+919893633141" class="btn btn--outline btn--lg">
+              Call Store
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Slide-out Gift List Inquiry Drawer -->
+  <dialog class="gift-drawer" id="giftDrawer" aria-labelledby="giftDrawerTitle">
+    <div class="gift-drawer__panel">
+      <div class="gift-drawer__header">
+        <div>
+          <span class="section-kicker">Your Curated Picks</span>
+          <h2 id="giftDrawerTitle">Store Gift List</h2>
+        </div>
+        <button type="button" class="modal-close" id="closeDrawerBtn" aria-label="Close Gift List">✕</button>
+      </div>
+
+      <div class="gift-drawer__body" id="giftDrawerBody">
+        <!-- Hydrated by script.js -->
+      </div>
+
+      <div class="gift-drawer__footer" id="giftDrawerFooter">
+        <div class="drawer-summary">
+          <span>Selected Items</span>
+          <strong id="drawerTotalCount">0 items</strong>
+        </div>
+        <div class="drawer-note-wrap">
+          <label for="drawerCustomNote" class="sr-only">Custom wrapping or delivery note</label>
+          <input
+            type="text"
+            id="drawerCustomNote"
+            placeholder="Optional note (e.g. Wedding wrapping, pickup at 6 PM)"
+          />
+        </div>
+        <button type="button" class="btn btn--primary btn--full btn--lg" id="sendListWhatsAppBtn">
+          Ask Availability on WhatsApp
+        </button>
+        <div class="drawer-subactions">
+          <button type="button" class="btn btn--outline btn--sm" id="copyGiftListBtn">Copy List</button>
+          <button type="button" class="btn btn--ghost btn--sm" id="clearGiftListBtn">Clear All</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Floating Back To Top Button -->
+  <button type="button" class="floating-top-btn" id="floatingTopBtn" aria-label="Scroll back to top" hidden>
+    ↑
+  </button>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

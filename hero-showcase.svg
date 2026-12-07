@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="750" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3E121D"/>
+      <stop offset="52%" stop-color="#6B1D2F"/>
+      <stop offset="100%" stop-color="#2D0C14"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#FFD98E" stop-opacity="0.92"/>
+      <stop offset="45%" stop-color="#E2A84B" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#6B1D2F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7DDA1"/>
+      <stop offset="50%" stop-color="#C9923B"/>
+      <stop offset="100%" stop-color="#8C5D1B"/>
+    </linearGradient>
+    <linearGradient id="table" x1="0" y1="530" x2="0" y2="750" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5B3423"/>
+      <stop offset="100%" stop-color="#2C170F"/>
+    </linearGradient>
+    <linearGradient id="boxMaroon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9A2D46"/>
+      <stop offset="100%" stop-color="#551322"/>
+    </linearGradient>
+    <linearGradient id="boxCream" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF9F0"/>
+      <stop offset="100%" stop-color="#E7D8C2"/>
+    </linearGradient>
+    <radialGradient id="flame" cx="50%" cy="60%" r="50%">
+      <stop offset="0%" stop-color="#FFFBE0"/>
+      <stop offset="55%" stop-color="#FFB938"/>
+      <stop offset="100%" stop-color="#FF6B1A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Rich Backdrop -->
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <circle cx="600" cy="300" r="370" fill="url(#halo)"/>
+
+  <!-- Subtle Arched Niche Pattern -->
+  <path d="M120 530V230C120 120 260 60 600 60C940 60 1080 120 1080 230V530" stroke="#F0CA7A" stroke-opacity="0.16" stroke-width="2"/>
+  <circle cx="600" cy="310" r="220" stroke="#F0CA7A" stroke-opacity="0.14" stroke-width="1.5" stroke-dasharray="6 8"/>
+
+  <!-- Teak Display Table -->
+  <rect x="0" y="530" width="1200" height="220" fill="url(#table)"/>
+  <rect x="0" y="530" width="1200" height="6" fill="url(#gold)" opacity="0.65"/>
+
+  <!-- Centerpiece Framed Devotional Artwork (Radha-Krishna inspired serene art) -->
+  <g transform="translate(390 115)">
+    <rect x="0" y="0" width="420" height="390" rx="18" fill="#1F0D12" stroke="url(#gold)" stroke-width="12"/>
+    <rect x="18" y="18" width="384" height="354" rx="10" fill="#2F131C" stroke="#EBC573" stroke-opacity="0.45" stroke-width="2"/>
+    <circle cx="210" cy="185" r="118" fill="url(#halo)"/>
+    <!-- Stylized Golden Flute & Peacock Crown Motif -->
+    <ellipse cx="168" cy="155" rx="34" ry="42" fill="#E9B86B" opacity="0.88"/>
+    <ellipse cx="252" cy="162" rx="31" ry="39" fill="#F4D392" opacity="0.88"/>
+    <path d="M122 285C122 225 148 205 176 205C204 205 215 225 220 285Z" fill="#7D2439" stroke="url(#gold)" stroke-width="2.5"/>
+    <path d="M210 285C216 225 232 208 256 208C280 208 298 228 302 285Z" fill="#9E3148" stroke="url(#gold)" stroke-width="2.5"/>
+    <!-- Peacock Feather & Crown -->
+    <path d="M158 112C155 82 178 65 192 84C198 92 186 112 172 115Z" fill="#3B8D7B" stroke="url(#gold)" stroke-width="2"/>
+    <circle cx="176" cy="89" r="5" fill="#F8D882"/>
+    <!-- Flute -->
+    <line x1="120" y1="205" x2="270" y2="188" stroke="url(#gold)" stroke-width="5" stroke-linecap="round"/>
+    <!-- Lotus Base -->
+    <path d="M130 315C165 292 255 292 290 315C255 334 165 334 130 315Z" fill="url(#gold)" opacity="0.85"/>
+    <circle cx="210" cy="305" r="14" fill="#FFF2CD"/>
+  </g>
+
+  <!-- Left Gift Hampers Stack -->
+  <g transform="translate(105 370)">
+    <rect x="0" y="90" width="215" height="125" rx="10" fill="url(#boxCream)" stroke="#D4B06A" stroke-width="2"/>
+    <rect x="-8" y="72" width="231" height="28" rx="6" fill="#F3E6D3" stroke="#C9923B" stroke-width="2"/>
+    <rect x="93" y="72" width="28" height="143" fill="#7D2036"/>
+    <path d="M107 72C82 40 50 56 76 72M107 72C132 40 164 56 138 72" stroke="#7D2036" stroke-width="8" stroke-linecap="round"/>
+
+    <rect x="35" y="-5" width="145" height="82" rx="8" fill="url(#boxMaroon)" stroke="url(#gold)" stroke-width="2"/>
+    <rect x="95" y="-5" width="22" height="82" fill="url(#gold)"/>
+    <path d="M106 -5C84 -32 58 -16 80 -5M106 -5C128 -32 154 -16 132 -5" stroke="url(#gold)" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <!-- Right Brass Lantern & Decor Vase -->
+  <g transform="translate(865 265)">
+    <!-- Hanging / Standing Brass Lantern -->
+    <path d="M70 55H170L188 215H52L70 55Z" fill="#2A1217" stroke="url(#gold)" stroke-width="5"/>
+    <ellipse cx="120" cy="135" rx="45" ry="62" fill="url(#flame)" opacity="0.85"/>
+    <path d="M90 72H150M80 135H160M72 195H168" stroke="url(#gold)" stroke-width="2.5"/>
+    <path d="M62 55C78 24 162 24 178 55Z" fill="url(#gold)"/>
+    <circle cx="120" cy="20" r="10" stroke="url(#gold)" stroke-width="3"/>
+    <rect x="44" y="215" width="152" height="16" rx="5" fill="url(#gold)"/>
+    <!-- Ceramic Vase Beside -->
+    <path d="M210 175C192 200 190 250 202 285H264C276 250 274 200 256 175L248 145H218L210 175Z" fill="#F2E7D8" stroke="#C9923B" stroke-width="2.5"/>
+    <path d="M233 145C220 110 200 95 186 78M233 145C245 102 262 88 278 72M233 145V66" stroke="#D9A85B" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="186" cy="78" r="8" fill="#E89A63"/>
+    <circle cx="233" cy="64" r="9" fill="#F6C86E"/>
+    <circle cx="278" cy="72" r="7" fill="#E89A63"/>
+  </g>
+
+  <!-- Foreground Lit Brass Diya -->
+  <g transform="translate(540 548)">
+    <ellipse cx="60" cy="12" rx="44" ry="38" fill="url(#flame)"/>
+    <path d="M60 -18C72 0 74 16 60 22C46 16 48 0 60 -18Z" fill="#FFF7C8"/>
+    <path d="M12 28H108C96 52 24 52 12 28Z" fill="url(#gold)"/>
+    <ellipse cx="60" cy="28" rx="48" ry="8" fill="#8C5D1B"/>
+    <rect x="38" y="45" width="44" height="10" rx="4" fill="url(#gold)"/>
+  </g>
+
+  <!-- Floating Warm Bokeh Sparkles -->
+  <circle cx="265" cy="185" r="4" fill="#FFE6A3" opacity="0.7"/>
+  <circle cx="320" cy="135" r="2.5" fill="#FFE6A3" opacity="0.6"/>
+  <circle cx="910" cy="160" r="3.5" fill="#FFE6A3" opacity="0.7"/>
+  <circle cx="1015" cy="215" r="2.5" fill="#FFE6A3" opacity="0.5"/>
+  <circle cx="180" cy="310" r="3" fill="#FFE6A3" opacity="0.6"/>
+</svg>

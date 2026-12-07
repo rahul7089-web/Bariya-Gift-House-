@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="640" y2="640" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7F2EA"/>
+      <stop offset="100%" stop-color="#E5DDD0"/>
+    </linearGradient>
+    <linearGradient id="copper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F0B98D"/>
+      <stop offset="50%" stop-color="#C87542"/>
+      <stop offset="100%" stop-color="#8A4721"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="640" fill="url(#bg)"/>
+  <circle cx="320" cy="320" r="220" fill="#FFFFFF" opacity="0.65"/>
+
+  <!-- Hammered Copper Serving Tray -->
+  <ellipse cx="320" cy="465" rx="225" ry="44" fill="url(#copper)"/>
+  <ellipse cx="320" cy="456" rx="205" ry="34" fill="#F5D8BA" stroke="#9B552A" stroke-width="2"/>
+
+  <!-- Ceramic Teapot -->
+  <g transform="translate(155 225)">
+    <path d="M55 95C55 52 175 52 175 95C185 152 162 206 115 206C68 206 45 152 55 95Z" fill="#FFFDF9" stroke="#C78F37" stroke-width="3"/>
+    <path d="M175 104C212 96 222 148 174 166" stroke="#C78F37" stroke-width="8" stroke-linecap="round"/>
+    <path d="M56 122L18 96L26 84L64 102" fill="#FFFDF9" stroke="#C78F37" stroke-width="3" stroke-linejoin="round"/>
+    <ellipse cx="115" cy="70" rx="46" ry="12" fill="#F2E2CC" stroke="#C78F37" stroke-width="2.5"/>
+    <circle cx="115" cy="48" r="12" fill="#C78F37"/>
+    <path d="M84 128H146" stroke="#6B1D2F" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Ceramic Cup & Saucer Stack -->
+  <g transform="translate(365 315)">
+    <path d="M15 35H115C110 85 95 108 65 108C35 108 20 85 15 35Z" fill="#FFFDF9" stroke="#6B1D2F" stroke-width="3"/>
+    <path d="M113 48C136 48 138 82 108 86" stroke="#6B1D2F" stroke-width="6" stroke-linecap="round"/>
+    <ellipse cx="65" cy="112" rx="68" ry="12" fill="#F2E2CC" stroke="#C78F37" stroke-width="2.5"/>
+  </g>
+
+  <!-- Insulated Gift Flask -->
+  <g transform="translate(455 160)">
+    <rect x="0" y="40" width="66" height="215" rx="16" fill="#466959" stroke="#C78F37" stroke-width="3"/>
+    <rect x="8" y="10" width="50" height="34" rx="8" fill="#C78F37"/>
+    <rect x="0" y="95" width="66" height="14" fill="#F6D992" opacity="0.6"/>
+  </g>
+</svg>
